@@ -1,0 +1,186 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "me.ag2s.cronet",
+    "module": "core",
+    "version": "Beta-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.google.android.gms",
+          "module": "play-services-cronet",
+          "version": {
+            "requires": "18.1.0"
+          },
+          "excludes": [
+            {
+              "group": "org.chromium.net",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "com.huawei.hms",
+          "module": "hquic-provider",
+          "version": {
+            "requires": "5.0.2.300"
+          },
+          "excludes": [
+            {
+              "group": "org.chromium.net",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          },
+          "excludes": [
+            {
+              "group": "org.chromium.net",
+              "module": "*"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "name": "core-Beta-SNAPSHOT.aar",
+          "url": "core-Beta-SNAPSHOT.aar",
+          "size": 1283283,
+          "sha512": "a4a1f454ec98c5dff53e6797407e42b35ecddd12250497ff85b47b1922d17b0f625780a8ee0d8079ad8718a7855eb6d6cd07704fdfe5490e33f67ecf99c7b1cb",
+          "sha256": "8528cf2cfbe85ba253fa3e55737834d1bd23028844409e1628ae2f32980beac0",
+          "sha1": "e879fd5eeccfefee732be691dfeb93df0ebdebd1",
+          "md5": "c45a45b8fb652faea8d0c003aab20be4"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.startup",
+          "module": "startup-runtime",
+          "version": {
+            "requires": "1.2.0"
+          },
+          "excludes": [
+            {
+              "group": "org.chromium.net",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "com.google.protobuf",
+          "module": "protobuf-javalite",
+          "version": {
+            "requires": "4.34.1"
+          },
+          "excludes": [
+            {
+              "group": "org.chromium.net",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "com.google.android.gms",
+          "module": "play-services-cronet",
+          "version": {
+            "requires": "18.1.0"
+          },
+          "excludes": [
+            {
+              "group": "org.chromium.net",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "com.huawei.hms",
+          "module": "hquic-provider",
+          "version": {
+            "requires": "5.0.2.300"
+          },
+          "excludes": [
+            {
+              "group": "org.chromium.net",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          },
+          "excludes": [
+            {
+              "group": "org.chromium.net",
+              "module": "*"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "name": "core-Beta-SNAPSHOT.aar",
+          "url": "core-Beta-SNAPSHOT.aar",
+          "size": 1283283,
+          "sha512": "a4a1f454ec98c5dff53e6797407e42b35ecddd12250497ff85b47b1922d17b0f625780a8ee0d8079ad8718a7855eb6d6cd07704fdfe5490e33f67ecf99c7b1cb",
+          "sha256": "8528cf2cfbe85ba253fa3e55737834d1bd23028844409e1628ae2f32980beac0",
+          "sha1": "e879fd5eeccfefee732be691dfeb93df0ebdebd1",
+          "md5": "c45a45b8fb652faea8d0c003aab20be4"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "core-Beta-SNAPSHOT-sources.jar",
+          "url": "core-Beta-SNAPSHOT-sources.jar",
+          "size": 13800,
+          "sha512": "a1465c99f492a8e33b87509f58cebbfaa3eb69e08a5613a7dcbb5e2ea967161d7b58be4d3187dd928c4329661db989eac6286002f99b80db92ba7994b7cfbb3d",
+          "sha256": "7c403cffda4c2278f69691c92613d0b610f0e2344167cc1299c82272e94757ed",
+          "sha1": "80a037daa3826b2cd4c6e776e22bb00ab8df5e0b",
+          "md5": "3339769661033260a4b572d26a0c4dd7"
+        }
+      ]
+    }
+  ]
+}
